@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sweet & Savory by Anam | Premium Custom Cakes Lahore</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Sweet & Savory by Anam | Custom Cakes Lahore</title>
     <!-- Google Fonts for Couture Pastry Vibe -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <!-- FontAwesome for Social Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
@@ -28,20 +28,23 @@
             padding: 0;
             box-sizing: border-box;
             scroll-behavior: smooth;
+            -webkit-tap-highlight-color: transparent; /* Removes blue tap flash on mobile */
         }
 
         body {
             font-family: var(--font-body);
             background-color: var(--bg-light);
             color: var(--text-dark);
-            line-height: 1.6;
+            line-height: 1.5;
+            overflow-x: hidden;
         }
 
         /* --- Header / Navigation --- */
         header {
             background-color: rgba(253, 251, 247, 0.95);
             backdrop-filter: blur(10px);
-            padding: 15px 5%;
+            -webkit-backdrop-filter: blur(10px);
+            padding: 12px 16px;
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -54,7 +57,7 @@
         .logo-container {
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 8px;
         }
 
         .logo-text {
@@ -65,27 +68,34 @@
         .brand-name {
             font-family: var(--font-heading);
             color: var(--text-dark);
-            font-size: 1.4rem;
+            font-size: 1.15rem;
             font-weight: 600;
             letter-spacing: 0.5px;
+            line-height: 1.2;
         }
 
         .brand-tagline {
-            font-size: 0.7rem;
+            font-size: 0.6rem;
             text-transform: uppercase;
-            letter-spacing: 2px;
+            letter-spacing: 1.5px;
             color: var(--accent-rose);
-            font-weight: 600;
+            font-weight: 700;
+            margin-top: 1px;
+        }
+
+        nav {
+            display: flex;
+            gap: 12px;
         }
 
         nav a {
             color: var(--text-dark);
             text-decoration: none;
-            margin-left: 25px;
-            font-size: 0.85rem;
-            font-weight: 500;
-            letter-spacing: 1px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
             text-transform: uppercase;
+            padding: 8px 4px; /* Generous tap target */
             transition: color 0.3s ease;
         }
 
@@ -95,22 +105,23 @@
 
         /* --- Hero Section --- */
         .hero {
-            background: linear-gradient(rgba(253, 251, 247, 0.9), rgba(253, 251, 247, 0.75)), url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=1600') no-repeat center center/cover;
-            height: 65vh;
+            background: linear-gradient(rgba(253, 251, 247, 0.92), rgba(253, 251, 247, 0.82)), url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=1000') no-repeat center center/cover;
+            min-height: 50vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
             text-align: center;
-            padding: 0 20px;
+            padding: 40px 20px;
         }
 
         .hero h1 {
             font-family: var(--font-heading);
-            font-size: 3.5rem;
+            font-size: 2.2rem;
             color: var(--text-dark);
-            margin-bottom: 10px;
+            margin-bottom: 12px;
             font-weight: 400;
+            line-height: 1.2;
         }
 
         .hero h1 span {
@@ -119,63 +130,70 @@
         }
 
         .hero p {
-            font-size: 1.1rem;
-            max-width: 600px;
-            margin-bottom: 25px;
+            font-size: 0.95rem;
+            max-width: 500px;
+            margin-bottom: 24px;
             font-weight: 300;
             color: #665a58;
+            padding: 0 10px;
         }
 
         .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
             background-color: var(--text-dark);
             color: var(--bg-light);
-            padding: 12px 35px;
+            padding: 14px 28px;
             font-family: var(--font-body);
-            font-size: 0.85rem;
-            font-weight: 600;
-            letter-spacing: 2px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
             border-radius: 50px;
             border: none;
             cursor: pointer;
             text-decoration: none;
             transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(45, 37, 36, 0.15);
+            box-shadow: 0 4px 15px rgba(45, 37, 36, 0.12);
+            min-height: 48px; /* Safe minimum touch target */
         }
 
-        .btn:hover {
+        .btn:active, .btn:hover {
             background-color: var(--accent-rose);
             color: var(--text-light);
-            transform: translateY(-2px);
+            transform: translateY(-1px);
         }
 
         /* --- Brand Highlight Notice Bar --- */
         .notice-bar {
             background-color: var(--accent-rose-light);
-            padding: 15px 5%;
-            display: flex;
-            justify-content: center;
-            gap: 50px;
-            flex-wrap: wrap;
+            padding: 12px 16px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+            text-align: center;
         }
 
         .notice-item {
-            font-size: 0.85rem;
+            font-size: 0.8rem;
             font-weight: 600;
             color: var(--text-dark);
             display: flex;
             align-items: center;
-            gap: 10px;
-            letter-spacing: 1px;
+            justify-content: center;
+            gap: 8px;
+            letter-spacing: 0.5px;
         }
 
         .notice-item i {
             color: var(--accent-rose);
-            font-size: 1.1rem;
+            font-size: 1rem;
         }
 
-        /* --- Collection Layouts --- */
+        /* --- Collection Sections --- */
         .menu-section {
-            padding: 80px 10%;
+            padding: 48px 16px;
         }
 
         .menu-section:nth-child(even) {
@@ -185,65 +203,62 @@
         .section-title {
             font-family: var(--font-heading);
             text-align: center;
-            font-size: 2.4rem;
-            margin-bottom: 10px;
+            font-size: 1.8rem;
+            margin-bottom: 8px;
             color: var(--text-dark);
             font-weight: 400;
         }
 
         .section-subtitle {
             text-align: center;
-            font-size: 0.95rem;
+            font-size: 0.85rem;
             color: #887a77;
-            margin-bottom: 50px;
-            max-width: 600px;
+            margin-bottom: 32px;
+            max-width: 500px;
             margin-left: auto;
             margin-right: auto;
+            padding: 0 12px;
         }
 
-        /* Dynamic Grid Layout */
+        /* Responsive Grid Container (Mobile-First: 1 column, adapts on tablets/desktops) */
         .sanity-products-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 40px;
+            grid-template-columns: 1fr;
+            gap: 24px;
+            max-width: 1100px;
+            margin: 0 auto;
         }
 
         /* Loading / Error States */
         .loading-text {
-            grid-column: 1 / -1;
             text-align: center;
             color: #a89a97;
             font-style: italic;
-            padding: 40px;
-            font-size: 1.1rem;
+            padding: 30px;
+            font-size: 1rem;
         }
 
         /* --- Product Card Styling --- */
         .product-card {
             background: #ffffff;
-            border-radius: 20px;
+            border-radius: 16px;
             overflow: hidden;
-            box-shadow: 0 10px 30px rgba(74, 63, 61, 0.04);
-            border: 1px solid rgba(220, 164, 158, 0.15);
+            box-shadow: 0 4px 20px rgba(74, 63, 61, 0.03);
+            border: 1px solid rgba(220, 164, 158, 0.12);
             display: flex;
             flex-direction: column;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .product-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 35px rgba(220, 164, 158, 0.15);
+            width: 100%;
         }
 
         .product-card img {
             width: 100%;
-            height: 250px;
+            height: 220px;
             object-fit: cover;
-            border-bottom: 1px solid rgba(220, 164, 158, 0.1);
+            border-bottom: 1px solid rgba(220, 164, 158, 0.08);
         }
 
         .product-card-content {
-            padding: 25px;
+            padding: 20px;
             display: flex;
             flex-direction: column;
             flex-grow: 1;
@@ -251,38 +266,40 @@
 
         .product-card-content h3 {
             font-family: var(--font-heading);
-            font-size: 1.3rem;
+            font-size: 1.2rem;
             color: var(--text-dark);
-            margin-bottom: 10px;
+            margin-bottom: 8px;
             font-weight: 600;
         }
 
         .product-card-content p {
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             color: #6e605d;
             font-weight: 300;
-            margin-bottom: 20px;
+            margin-bottom: 16px;
             flex-grow: 1;
+            line-height: 1.4;
         }
 
         .order-wa-btn {
             background-color: #25d366;
             color: white;
             text-align: center;
-            padding: 10px 15px;
+            padding: 12px 16px;
             border-radius: 50px;
             text-decoration: none;
-            font-weight: 600;
-            font-size: 0.85rem;
+            font-weight: 700;
+            font-size: 0.8rem;
             letter-spacing: 0.5px;
             display: inline-flex;
             align-items: center;
             justify-content: center;
             gap: 8px;
-            transition: background-color 0.3s ease;
+            min-height: 44px; /* Optimized mobile action element */
+            transition: background-color 0.2s ease;
         }
 
-        .order-wa-btn:hover {
+        .order-wa-btn:active {
             background-color: #1ebd56;
         }
 
@@ -290,70 +307,95 @@
         footer {
             background-color: var(--bg-dark);
             color: var(--bg-light);
-            padding: 70px 5% 40px 5%;
+            padding: 48px 16px 24px 16px;
             text-align: center;
         }
 
         .footer-content {
-            max-width: 600px;
+            max-width: 500px;
             margin: 0 auto;
         }
 
         .footer-content h3 {
             font-family: var(--font-heading);
-            font-size: 2rem;
+            font-size: 1.6rem;
             color: var(--accent-rose);
-            margin-bottom: 15px;
+            margin-bottom: 12px;
         }
 
         .footer-content p {
-            font-size: 0.95rem;
+            font-size: 0.85rem;
             font-weight: 300;
             color: #dfd8d6;
-            margin-bottom: 30px;
+            margin-bottom: 24px;
         }
 
         .social-links {
             display: flex;
             justify-content: center;
-            gap: 25px;
-            margin-bottom: 40px;
+            gap: 20px;
+            margin-bottom: 32px;
         }
 
         .social-links a {
             color: var(--accent-rose);
-            font-size: 1.6rem;
-            transition: transform 0.3s ease, color 0.3s ease;
+            font-size: 1.4rem;
+            padding: 8px; /* Larger tap targets */
+            transition: color 0.3s ease;
         }
 
-        .social-links a:hover {
-            transform: translateY(-3px);
+        .social-links a:active {
             color: var(--text-light);
         }
 
         .copyright {
-            font-size: 0.8rem;
+            font-size: 0.75rem;
             color: #a89a97;
             border-top: 1px solid rgba(220, 164, 158, 0.1);
-            padding-top: 25px;
+            padding-top: 20px;
+            line-height: 1.4;
         }
 
-        /* --- Responsive Viewports --- */
-        @media (max-width: 768px) {
+        /* --- Non-Mobile Upward Responsive Layout Adapters --- */
+        @media (min-width: 480px) {
+            .notice-bar {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 16px;
+            }
+        }
+
+        @media (min-width: 768px) {
             header {
-                flex-direction: column;
-                gap: 15px;
+                padding: 16px 5%;
+            }
+            .brand-name {
+                font-size: 1.4rem;
+            }
+            .brand-tagline {
+                font-size: 0.7rem;
+            }
+            nav {
+                gap: 24px;
             }
             nav a {
-                margin: 0 10px;
+                font-size: 0.85rem;
+            }
+            .hero {
+                height: 60vh;
+                padding: 0 40px;
             }
             .hero h1 {
-                font-size: 2.5rem;
+                font-size: 3.2rem;
             }
-            .notice-bar {
-                flex-direction: column;
-                gap: 15px;
-                align-items: center;
+            .menu-section {
+                padding: 80px 10%;
+            }
+            .section-title {
+                font-size: 2.2rem;
+            }
+            .sanity-products-grid {
+                grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+                gap: 32px;
             }
         }
     </style>
@@ -370,14 +412,14 @@
         </div>
         <nav>
             <a href="#custom-cakes">Cakes</a>
-            <a href="#delicate-desserts">Desserts & Savories</a>
-            <a href="#contact-booking">Book Now</a>
+            <a href="#delicate-desserts">Desserts</a>
+            <a href="#contact-booking">Book</a>
         </nav>
     </header>
 
     <!-- Custom Hero Block -->
     <section class="hero">
-        <h1>Cakes Crafted with <span>Couture Precision</span></h1>
+        <h1>Cakes Crafted with <br><span>Couture Precision</span></h1>
         <p>Premium handcrafted bakes, custom celebration cakes, and savory boxes delivered fresh to your doorstep in Lahore.</p>
         <a href="https://wa.me/923281542456" target="_blank" class="btn">
             <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
@@ -386,9 +428,9 @@
 
     <!-- Service/Protocol Highlight Strip -->
     <div class="notice-bar">
-        <div class="notice-item"><i class="fa-solid fa-cookie-bite"></i> Lahore Home Baker</div>
-        <div class="notice-item"><i class="fa-solid fa-cake-candles"></i> 100% Customized Designs</div>
-        <div class="notice-item"><i class="fa-solid fa-motorcycle"></i> Safe Home Delivery</div>
+        <div class="notice-item"><i class="fa-solid fa-cookie-bite"></i> Lahore Baker</div>
+        <div class="notice-item"><i class="fa-solid fa-cake-candles"></i> 100% Custom</div>
+        <div class="notice-item"><i class="fa-solid fa-motorcycle"></i> Safe Delivery</div>
     </div>
 
     <!-- Section: Custom Celebration Cakes -->
@@ -403,7 +445,7 @@
 
     <!-- Section: Delicate Desserts & Savories -->
     <section id="delicate-desserts" class="menu-section">
-        <h2 class="section-title">🧁 Desserts & Savory platters</h2>
+        <h2 class="section-title">🧁 Desserts & Savory Platters</h2>
         <p class="section-subtitle">Artisanal dessert platters, cupcakes, gourmet brownies, and custom savory treat collections.</p>
         
         <div class="sanity-products-grid" id="desserts-container">
@@ -415,14 +457,13 @@
     <footer id="contact-booking">
         <div class="footer-content">
             <h3>Sweet & Savory by Anam</h3>
-            <p>Every confectionery design is baked fresh from scratch in small, premium batches.</p>
+            <p>Every confectionery design is baked fresh from scratch in small, premium batches in Lahore.</p>
             <p>To plan your bespoke theme cake or book a savory platter, message us directly via our digital handles.</p>
             
             <div class="social-links">
                 <a href="https://wa.me/923281542456" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
                 <a href="https://www.tiktok.com/@anamshahroz07?_t=8rsrCL9CThQ&_r=1" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
                 <a href="https://www.instagram.com/sweetsavorybyanam" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
             </div>
         </div>
         <div class="copyright">
@@ -450,7 +491,7 @@
 
             if (!cakesContainer || !dessertsContainer) return;
 
-            // Updated query pulls plain 'imageUrl' property directly from Sanity schema
+            // Fetch product metrics
             const query = `*[_type == "product"] {                
                 title,                
                 category,                
@@ -465,13 +506,13 @@
                 dessertsContainer.innerHTML = '';            
 
                 products.forEach(product => {
-                    // Direct WhatsApp custom product message link builder
+                    // Pre-filled custom WhatsApp template links
                     const encodedMessage = encodeURIComponent(`Hi Anam! I'm interested in ordering your "${product.title}". Could you share pricing and custom details?`);
                     const waLink = `https://wa.me/923281542456?text=${encodedMessage}`;
 
                     const productCard = `                        
                         <div class="product-card">                            
-                            ${product.imageUrl ? `<img src="${product.imageUrl}" alt="${product.title}">` : ''}                            
+                            ${product.imageUrl ? `<img src="${product.imageUrl}" alt="${product.title}" loading="lazy">` : ''}                            
                             <div class="product-card-content">
                                 <h3>${product.title}</h3>                            
                                 <p>${product.description || ''}</p>                        
@@ -498,12 +539,12 @@
                 }        
             } catch (error) {            
                 console.error('Error fetching data from Sanity:', error);            
-                cakesContainer.innerHTML = `<p style="color: #cc0000; grid-column: 1/-1; text-align: center;">Error connecting to bakery database: ${error.message}</p>`;
+                cakesContainer.innerHTML = `<p style="color: #cc0000; grid-column: 1/-1; text-align: center; padding: 20px;">Error connecting to backend database: ${error.message}</p>`;
                 dessertsContainer.innerHTML = cakesContainer.innerHTML;
             }    
         }    
 
-        // Directly invoke on loading sequence complete
+        // Run instantly
         fetchSweetSavoryCreations();
     </script>
 </body>
